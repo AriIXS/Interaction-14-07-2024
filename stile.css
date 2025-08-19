@@ -1,0 +1,15 @@
+/*SELECTORES*/
+/* por objeto*/
+p {
+    color: blueviolet;
+}
+
+/*por clase*/
+.titulo {
+    color: aquamarine;
+}
+
+/*por id*/
+#titulo2 {
+    color: blue;
+}
